@@ -1,0 +1,1 @@
+/Users/jhon.agudelo/dev/Shopify/eco-style/AGENTS.md
